@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 # OCI Image Spec Annotations (https://github.com/opencontainers/image-spec/blob/main/annotations.md)
 LABEL org.opencontainers.image.title="podshell"
